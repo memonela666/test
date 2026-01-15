@@ -14,6 +14,20 @@ server to Cursor, plus a few checks if things do not connect.
 Pick the MCP server package you intend to use. If you already have the package
 name from its docs, keep it handy for the next step.
 
+If you do not know which package to use yet, start here:
+
+- Search npm or GitHub for "mcp chrome devtools" or "mcp cdp".
+- Open the README for any candidate and confirm it is an MCP server that talks
+  to the Chrome DevTools Protocol (CDP).
+- Note the exact install or run command and any required flags or env vars
+  (common ones include a CDP URL or port).
+
+Example search command:
+
+```
+npm search "mcp chrome devtools"
+```
+
 ## Step 2: Start Chrome with remote debugging
 
 Launch Chrome with remote debugging enabled. Example (Linux):
